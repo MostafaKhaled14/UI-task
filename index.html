@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI-Task</title>
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <section>
+      <div class="header">
+        <div class="date">
+          الرياض<i class="fa-solid fa-location-dot"></i> <span class="my-span">3/9/2024</span> <i class="fa-solid fa-calendar-minus"></i>
+        </div>
+        <div class="nav-content">
+          <div class="arrow-down">
+            <i class="fa-solid fa-angle-down"></i>
+            كيف تتحقق
+          </div>
+          <h5>موقع حكومي رسمي تابع لحكومة المملكة العربية السعودية</h5>
+          <img class="saudi-flag-image" src="./images/saudi-flag.png" alt="saudi-flag-image" />
+        </div>
+      </div>
+      <div class="nav-header">
+        <div class="search-language">
+          <div>
+            <span>English</span>
+            <i class="fa-solid fa-language"></i>
+          </div>
+          <div>
+            <span>بحث</span>
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+        </div>
+
+        <div style="position: relative; margin-right: auto">
+          <div class="menu-icon" id="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+
+          <div class="menu" id="menu">
+            <ul class="menu-links">
+              <li><a href="#">صح(صقوق حكومية)</a></li>
+              <li>
+                <a href="#" class="active">
+                  <i class="fa-solid fa-angle-down"></i>
+                  المركز الاعلامي
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <i class="fa-solid fa-angle-down"></i>
+                  المتعاملين الأوليين
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <i class="fa-solid fa-angle-down"></i>
+                  المستثمرون
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <i class="fa-solid fa-angle-down"></i>
+                  برامج الإصدارات
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <i class="fa-solid fa-angle-down"></i>
+                  عن المركز
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="logo">
+          <a href="#"><img src="./images/NDMC.png" alt="ndmc-image" /></a>
+        </div>
+      </div>
+      <div>
+        <div class="path">
+          <p>الرئيسية > المركز الاعلامي > <span>الأخبار والبيانات الصحفية</span></p>
+          <h2>الأخبار والبيانات الصحفية</h2>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div id="cards" class="cards"></div>
+      <div id="overlay" class="overlay">
+        <div class="popup">
+          <span id="close-btn" class="close-btn">x</span>
+          <div id="popup-card"></div>
+        </div>
+      </div>
+    </main>
+
+    <script src="js/min.js"></script>
+  </body>
+</html>
